@@ -1,6 +1,5 @@
 # ✨ Personal Portfolio Website
 
-### A Modern & Responsive Portfolio by Faria Islam
 
 Welcome to my personal portfolio repository! This project represents my academic journey, technical interests, skills, and development projects through a clean, modern, and responsive website.
 

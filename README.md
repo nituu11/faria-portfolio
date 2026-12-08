@@ -143,8 +143,6 @@ I plan to improve this portfolio by adding:
 
 ## 📬 Connect With Me
 
-**Faria Islam**
-Computer Science & Engineering Student
 
 - **GitHub:** [My GitHub Profile](https://github.com/nituu11)
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/faria-islam111/)

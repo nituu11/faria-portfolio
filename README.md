@@ -159,4 +159,10 @@ This project is created for educational and personal portfolio purposes. You are
 
 ---
 
-\<p align="center">   \<b>Designed & Developed by Faria Islam\</b>   \<br>   Building skills, creating projects, and learning every day. ✨ \</p>
+
+<p align="center">
+  <b>Designed & Developed by Faria Islam</b>
+  <br>
+  Building skills, creating projects, and learning every day. ✨
+</p>
+

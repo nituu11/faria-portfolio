@@ -8,14 +8,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Faria Islam | Portfolio</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
 
 </head>
 
-
 <body>
-
 
     <!-- ================= NAVBAR ================= -->
 
@@ -24,7 +24,6 @@
         <nav class="navbar">
 
             <a href="#" class="logo">FARIA</a>
-
 
             <ul class="nav-links">
 
@@ -58,26 +57,20 @@
     ☀️
 </button>
 
-
             <!-- Mobile Menu Button -->
 
             <button class="menu-btn">☰</button>
-
         </nav>
 
     </header>
-
-
 
     <!-- ================= MAIN ================= -->
 
     <main>
 
-
         <!-- ================= HOME ================= -->
 
         <section id="home" class="home">
-
 
             <div class="home-content">
 
@@ -85,59 +78,86 @@
                     Hello, I'm
                 </p>
 
-
                 <h1>
                     Faria Islam
                 </h1>
 
-
                 <h2>
                     CSE Student & Aspiring Data Analyst
                 </h2>
-
 
                 <p class="intro">
                     I am a Computer Science and Engineering student
                     interested in data analytics, programming and technology.
                 </p>
 
-
                 <div class="home-buttons">
-
-
-                    <a href="#projects" class="btn">
-                        View My Work
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work
+                        <i class="fas fa-arrow-up-right-from-square"></i>
                     </a>
-
-
-                    <a href="#contact" class="btn secondary-btn">
-                        Contact Me
+                    <a href="#contact" class="btn btn-outline">
+                        Let's Connect
+                        <i class="fas fa-paper-plane"></i>
                     </a>
-
-
                 </div>
-
 
             </div>
 
+<!-- Home Image with Social Icons -->
 
+<div class="home-image">
 
-            <!-- Home Image -->
+    <div class="image-stage" data-tilt>
+        <!-- Decorative Orbit -->
+        <div class="orbit-dot dot-one"></div>
+        <div class="orbit-dot dot-two"></div>
+        <div class="orbit-dot dot-three"></div>
+        <div class="orbit-dot dot-four"></div>
 
-            <div class="home-image">
+        <!-- Profile Picture -->
+        <div class="image-box">
+            <img src="images/profile.jpg" alt="Faria Islam">
+        </div>
 
+        <!-- Email -->
+        <a href="mailto:fariaislamnitu11@gmail.com"
+           class="social-icon email"
+           aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
 
-                <div class="image-box">
+        <!-- GitHub -->
+        <a href="https://github.com/nituu11"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-icon github"
+           aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
 
-                    <img
-                        src="images/profile.jpg"
-                        alt="Faria Islam"
-                    >
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/faria.islam.544688/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-icon facebook"
+           aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
 
-                </div>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/faria-islam111/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-icon linkedin"
+           aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
 
+    </div>
 
-            </div>
+</div>
+
 
 
         </section>
@@ -145,9 +165,9 @@
 <section id="about" class="about">
 
     <div class="section-title">
-        <p>Get To Know Me</p>
-        <h2>About Me</h2>
-    </div>
+    <p><span class="heading-emoji">✨</span> GET TO KNOW ME</p>
+    <h2>About Me</h2>
+</div>
 
     <div class="about-content">
 
@@ -205,11 +225,10 @@
 </section>
 <!-- ================= EDUCATION ================= -->
 <section id="education" class="education">
-
     <div class="education-heading">
-        <p>🎓 MY ACADEMIC JOURNEY</p>
-        <h2>Education & <span>Qualification</span></h2>
-    </div>
+    <p><span class="heading-emoji">🎓</span> MY ACADEMIC JOURNEY</p>
+    <h2>Education & Qualification</h2>
+</div>
 
     <div class="education-timeline">
 
@@ -282,23 +301,13 @@
 <!-- ================= SKILLS ================= -->
 
 <section id="skills" class="skills">
-
-    <div class="skills-heading">
-
-        <p>⚙ TECHNICAL EXPERTISE</p>
-
-        <h2>
-            Skills & <span>Tech Stack</span>
-        </h2>
-
-    </div>
-
-
+   <div class="skills-heading">
+    <p><span class="heading-emoji">⚙️</span> TECHNICAL EXPERTISE</p>
+    <h2>Skills & Tech Stack</h2>
+</div>
     <div class="tech-container">
 
-
         <!-- Frontend Development -->
-
         <div class="tech-card">
 
             <h3>💻 FRONTEND DEVELOPMENT</h3>
@@ -314,7 +323,6 @@
             </div>
 
         </div>
-
 
         <!-- Backend Development -->
 
@@ -334,7 +342,6 @@
 
         </div>
 
-
         <!-- Database Systems -->
 
         <div class="tech-card">
@@ -350,7 +357,6 @@
             </div>
 
         </div>
-
 
         <!-- Tools & Ecosystem -->
 
@@ -406,63 +412,175 @@
 
         </div>
 
-
     </div>
 
 </section>
 <!-- ================= PROJECTS ================= -->
 <section id="projects" class="projects">
-
     <div class="projects-heading">
-        <p>💻 MY RECENT WORK</p>
-        <h2>Featured <span>Projects</span></h2>
-    </div>
+    <p><span class="heading-emoji">💼</span> MY RECENT WORK</p>
 
+    <h2>Featured Projects</h2>
+
+    <p class="projects-subtitle">
+        Explore my projects, ideas and development journey.
+    </p>
+</div>
     <div class="projects-container">
 
         <!-- Project 1 -->
         <div class="project-card">
 
-            <div class="project-top">
-                <span class="project-number">01</span>
-                <span class="project-category">WEB DEVELOPMENT</span>
+            <div class="project-image project-image-one">
+                <span class="project-badge">WEB DEVELOPMENT</span>
             </div>
 
-            <div class="project-icon">🌐</div>
+            <div class="project-content">
 
-            <h3>Job Portal API</h3>
+                <h3>Job Portal API</h3>
 
-            <p>
-                A beginner-friendly job portal project developed
-                to manage job information and provide job-related
-                API functionalities.
-            </p>
+                <p>
+                    A beginner-friendly job portal project developed
+                    to manage job information and provide job-related
+                    API functionalities.
+                </p>
 
-            <div class="project-tags">
-                <span>Python</span>
-                <span>Django</span>
-                <span>REST API</span>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>REST API</span>
+                </div>
+
+                <a href="https://github.com/tonwi9046/Job-Portal-API"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    <span>⌘ Source Code</span>
+                    <span>↗</span>
+                </a>
+
             </div>
-
-            <a href="#" class="project-link">
-                View Project <span>↗</span>
-            </a>
-
         </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+
+            <div class="project-image project-image-two">
+                <span class="project-badge">WEB DEVELOPMENT</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Integrated Care and Support Platform</h3>
+
+                <p>
+                    A website-based platform designed to provide
+                    integrated care and support services through
+                    an organized and user-friendly system.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                </div>
+
+                <a href="https://github.com/nituu11/Integrated-Care-and-Support-Platform"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    <span>⌘ Source Code</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+
+            <div class="project-image project-image-three">
+                <span class="project-badge">IOT PROJECT</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Smart Diabetic Foot Monitoring</h3>
+
+                <p>
+                    An IoT-based monitoring system designed to
+                    observe diabetic foot conditions and support
+                    early detection of potential health risks.
+                </p>
+
+                <div class="project-tags">
+                    <span>ESP32</span>
+                    <span>FSR402 Pressure Sensors </span>
+                    <span>MLX90614 IR</span>
+                    <span>Arduino IDE</span>
+                </div>
+
+                <a href="https://github.com/nituu11/smart-diabetic-foot-monitoring"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    <span>⌘ Source Code</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+
+            <div class="project-image project-image-four">
+                <span class="project-badge">IOT PROJECT</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>IoT Health Monitoring System</h3>
+
+                <p>
+                    An IoT-based health monitoring system designed
+                    to collect and monitor health-related data using
+                    connected sensors and devices.
+                </p>
+
+                <div class="project-tags">
+                    <span>ESP32</span>
+                    <span>MAX3010X</span>
+                    <span>MLX90614 IR</span>
+                    <span>NEO-6M GPS</span>
+                    <span>6DOF accelerometer-gyroscope</span>
+                    <span>TP4056 charging module</span>
+                    <span>Arduino IDE</span>
+                </div>
+
+                <a href="https://github.com/nituu11/IoT-Health-Monitoring-System"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    <span>⌘ Source Code</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </div>
+
     </div>
 </section>
-
 <!-- ================= CERTIFICATES ================= -->
 <section id="certificates" class="certificates">
-
     <div class="certificates-heading">
-        <p>🏆 MY ACHIEVEMENTS</p>
-        <h2>Certificates & <span>Achievements</span></h2>
-        <p class="certificates-subtitle">
-            Courses, workshops and professional achievements.
-        </p>
-    </div>
+    <p><span class="heading-emoji">🏆</span> MY ACHIEVEMENTS</p>
 
+    <h2>Certificates & Achievements</h2>
+
+    <p class="certificates-subtitle">
+        Courses, workshops and professional achievements.
+    </p>
+</div>
     <div class="certificates-container">
 
         <!-- Certificate 1 -->
@@ -499,9 +617,9 @@
             <div class="certificate-icon">🏆</div>
             <span class="certificate-number">03 / PARTICIPATION</span>
 
-            <h3>BAIUST CSE Fest Fall 2025</h3>
+            <h3>Prompt Engineering — Junior Category</h3>
 
-            <p>Team Leader — Team nituu, Project Engineering Segment</p>
+            <p>Team Leader — Team Initia</p>
 
             <a href="certificates/certificate 3.pdf"target="_blank"
             rel="noopener noreferrer"
@@ -513,32 +631,38 @@
         <div class="certificate-card">
             <div class="certificate-icon">🐍</div>
             <span class="certificate-number">04 / COMPLETION</span>
-
             <h3>Python Basic Workshop</h3>
-
             <p>Preliminary Step for the Django Internship Program</p>
-
             <a href="certificates/certificate 4.pdf"target="_blank"
             rel="noopener noreferrer"
             class="certificate-link">
             <span>👁</span>View Certificate<span>↗</span></a>
         </div>
-
+        <!-- Certificate 5 -->
+        <div class="certificate-card">
+            <div class="certificate-icon">📈</div>
+            <span class="certificate-number">05 / PARTICIPATION</span>
+            <h3>Digital Mastery Program</h3>
+            <p>Nextgen Technical Institute</p>
+            <a href="certificates/certificates 5.pdf"target="_blank"
+            rel="noopener noreferrer"
+            class="certificate-link">
+            <span>👁</span>View Certificate<span>↗</span></a>
+        </div>
     </div>
 </section>
-
 <!-- ================= CONTACT ================= -->
 <section id="contact" class="contact">
-
     <div class="contact-heading">
-        <p>✉ GET IN TOUCH</p>
-        <h2>Contact <span>Me</span></h2>
-        <p class="contact-subtitle">
-            Have a question or want to work together?
-            Feel free to send me a message.
-        </p>
-    </div>
+    <p><span class="heading-emoji">✉️</span> GET IN TOUCH</p>
 
+    <h2>Contact Me</h2>
+
+    <p class="contact-subtitle">
+        Have a question or want to work together?
+        Feel free to send me a message.
+    </p>
+</div>
     <div class="contact-container">
 
         <!-- Contact Information -->
@@ -643,7 +767,6 @@
     <button id="back-to-top" type="button" aria-label="Back to top">
     ↑
 </button>
-
 
 </body>
 

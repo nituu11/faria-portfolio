@@ -1,5 +1,4 @@
 // ================= CONTACT FORM =================
-
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
@@ -32,7 +31,6 @@ if (contactForm && formStatus) {
     });
 }
 // ================= MOBILE MENU =================
-
 const menuBtn = document.querySelector(".menu-btn");
 const navLinks = document.querySelector(".nav-links");
 
@@ -53,7 +51,6 @@ if (menuBtn && navLinks) {
     });
 }
 // ================= THEME TOGGLE =================
-
 const themeBtn = document.querySelector(".theme-btn");
 
 if (themeBtn) {
@@ -70,7 +67,6 @@ if (themeBtn) {
     });
 }
 // ================= BACK TO TOP =================
-
 const backToTop = document.getElementById("back-to-top");
 
 if (backToTop) {
@@ -85,3 +81,48 @@ if (backToTop) {
         });
     });
 }
+
+// ================= 3D PROFILE TILT =================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const stage = document.querySelector(".image-stage");
+    const image = document.querySelector(".image-box");
+
+    if (!stage || !image) return;
+
+    const finePointer = window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    );
+
+    if (!finePointer.matches) return;
+
+    const maxTilt = 10;
+
+    stage.addEventListener("pointermove", function (event) {
+
+        if (event.pointerType !== "mouse") return;
+
+        const rect = stage.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const rotateY = (x - 0.5) * maxTilt * 2;
+        const rotateX = (0.5 - y) * maxTilt * 2;
+
+        image.style.transform =
+            `translateZ(20px) scale(1.04)
+             rotateX(${rotateX}deg)
+             rotateY(${rotateY}deg)`;
+
+    });
+
+    stage.addEventListener("pointerleave", function () {
+
+        image.style.transform =
+            "translateZ(0) scale(1) rotateX(0deg) rotateY(0deg)";
+
+    });
+
+});

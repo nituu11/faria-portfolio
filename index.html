@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-    
+<html lang="en">  
 <head>
 
     <meta charset="UTF-8">
@@ -10,7 +9,7 @@
     <title>Faria Islam | Portfolio</title>
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 
 </head>
@@ -46,12 +45,14 @@
                 <li>
                     <a href="#projects">Projects</a>
                 </li>
+                <li>
+                    <a href="#research">Research</a>
+                </li>
                 <li><a href="#certificates">Certificates</a></li>
 
                 <li>
                     <a href="#contact">Contact</a>
                 </li>
-
             </ul>
             <button class="theme-btn" type="button" aria-label="Toggle light and dark theme">
     ☀️
@@ -75,17 +76,17 @@
             <div class="home-content">
 
                 <p class="hello">
-                    Hello, I'm
+                    <span>Hello, I'm</span>
                 </p>
 
                 <h1>
-                    Faria Islam
+                    Faria <span>Islam</span>
                 </h1>
-
-                <h2>
-                    CSE Student & Aspiring Data Analyst
-                </h2>
-
+                <div class="role-badge">
+                    <span class="role-icon">&lt;/&gt;</span>
+                    <span class="role-divider"></span>
+                    <span class="role-text">CSE Student & Aspiring Data Analyst</span>
+                </div>
                 <p class="intro">
                     I am a Computer Science and Engineering student
                     interested in data analytics, programming and technology.
@@ -93,8 +94,9 @@
 
                 <div class="home-buttons">
                     <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
                         Explore My Work
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <span>→</span>
                     </a>
                     <a href="#contact" class="btn btn-outline">
                         Let's Connect
@@ -570,17 +572,112 @@
 
     </div>
 </section>
+
+<!-- ================= RESEARCH ================= -->
+
+<section id="research" class="research">
+
+    <!-- Research Heading -->
+    <div class="research-heading">
+
+        <p>
+            <span class="heading-emoji">💡</span>
+            RESEARCH & INNOVATION
+        </p>
+
+        <h2>
+            Research & <span>Publications</span>
+        </h2>
+
+        <!-- Gradient Underline -->
+        <div class="research-title-line"></div>
+
+        <p class="research-subtitle">
+            Exploring ideas and contributing to technology-driven research.
+        </p>
+
+    </div>
+
+    <!-- Research Featured Card -->
+    <div class="research-container">
+
+        <div class="research-card">
+
+            <!-- Left Content -->
+            <div class="research-content">
+
+                <!-- Animated Status -->
+                <div class="research-status-badge">
+                    <i class="fas fa-spinner"></i>
+                    <span>RESEARCH IN PROGRESS</span>
+                </div>
+
+                <!-- Research Title -->
+                <h3>Smart Diabetic Foot Monitoring</h3>
+
+                <h4 class="research-area">
+                    IoT <span>·</span>
+                    Healthcare Technology <span>·</span>
+                    Smart Monitoring
+                </h4>
+
+                <!-- Description -->
+                <p class="research-description">
+                    Working on a research paper based on the Smart
+                    Diabetic Foot Monitoring system, exploring
+                    technology-driven approaches for diabetic foot
+                    monitoring and early identification of potential
+                    health risks.
+                </p>
+
+                <!-- Research Technologies -->
+                <div class="research-tags">
+                    <span>📡 IoT Healthcare</span>
+                    <span>🦶 Foot Pressure Monitoring</span>
+                    <span>🌡️ Body Temperature Monitoring</span>
+                </div>
+
+                <!-- Manuscript Preparation -->
+                <div class="research-footer">
+                    <div class="manuscript-icon">📝</div>
+                    <div class="manuscript-info">
+                        <h4>Manuscript Preparation</h4>
+                        <p>Research paper writing is ongoing</p>
+                    </div>
+                    <div class="manuscript-year">
+                        2026
+                    </div>
+                </div>
+            </div>
+            <!-- Right Research Image -->
+            <div class="research-image">
+                <img
+                    src="images/research-foot.png"
+                    alt="Smart Diabetic Foot Monitoring Research Illustration"
+                >
+
+                <div class="research-image-overlay"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 <!-- ================= CERTIFICATES ================= -->
+
 <section id="certificates" class="certificates">
+
     <div class="certificates-heading">
-    <p><span class="heading-emoji">🏆</span> MY ACHIEVEMENTS</p>
+        <p><span class="heading-emoji">🏆</span> MY ACHIEVEMENTS</p>
+        <h2>Certificates & Achievements</h2>
+        <p class="certificates-subtitle">
+            Courses, workshops and professional achievements.
+        </p>
+    </div>
 
-    <h2>Certificates & Achievements</h2>
-
-    <p class="certificates-subtitle">
-        Courses, workshops and professional achievements.
-    </p>
-</div>
     <div class="certificates-container">
 
         <!-- Certificate 1 -->
@@ -590,12 +687,31 @@
 
             <h3>Basic Computer with Python Workshop 2024</h3>
 
-            <p>Organized by BAIUST Computer Club</p>
-            <a href="certificates/certificate 1.pdf"target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-            <span>👁</span>View Certificate<span>↗</span></a>
+            <p class="certificate-type">
+                Certificate of Appreciation
+            </p>
+
+            <div class="certificate-info">
+                <p>
+                    <strong>Organized by:</strong>
+                    BAIUST Computer Club
+                </p>
+            </div>
+
+            <div class="certificate-meta">
+                <span>📅</span>
+                <span>Basic Computer with Python Workshop · 2024</span>
+            </div>
+
+            <button class="certificate-link"
+                type="button"
+                data-pdf="certificates/certificate 1.pdf">
+                <span>👁</span>
+                View Certificate
+                <span>↗</span>
+            </button>
         </div>
+
 
         <!-- Certificate 2 -->
         <div class="certificate-card">
@@ -604,13 +720,36 @@
 
             <h3>Internship Appointment Letter</h3>
 
-            <p>10th Panel, BAIUST Computer Club</p>
+            <p class="certificate-type">
+                Internship Appointment
+            </p>
 
-            <a href="certificates/certificate 2.pdf"target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-            <span>👁</span>View Certificate<span>↗</span></a>
+            <div class="certificate-info">
+                <p>
+                    <strong>Panel:</strong>
+                    10th Panel
+                </p>
+
+                <p>
+                    <strong>Organized by:</strong>
+                    BAIUST Computer Club
+                </p>
+                <div class="certificate-meta">
+                    <span>📅</span>
+                    <span>9 May , 2026</span>
+                </div>
+
+            </div>
+
+            <button class="certificate-link"
+                type="button"
+                data-pdf="certificates/certificate 2.pdf">
+                <span>👁</span>
+                View Certificate
+                <span>↗</span>
+            </button>
         </div>
+
 
         <!-- Certificate 3 -->
         <div class="certificate-card">
@@ -619,38 +758,180 @@
 
             <h3>Prompt Engineering — Junior Category</h3>
 
-            <p>Team Leader — Team Initia</p>
+            <p class="certificate-type">
+                Certificate of Participation
+            </p>
 
-            <a href="certificates/certificate 3.pdf"target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-            <span>👁</span>View Certificate<span>↗</span></a>
+            <div class="certificate-info">
+                <p>
+                    <strong>Team Role:</strong>
+                    Team Leader
+                </p>
+
+                <p>
+                    <strong>Team:</strong>
+                    Team Initia
+                </p>
+            </div>
+
+            <div class="certificate-meta">
+                <span>📅</span>
+                <span>BAIUST CSE Fall Fest 2025 , November 2025</span>
+            </div>
+
+            <button class="certificate-link"
+                type="button"
+                data-pdf="certificates/certificate 3.pdf">
+                <span>👁</span>
+                View Certificate
+                <span>↗</span>
+            </button>
         </div>
+
 
         <!-- Certificate 4 -->
         <div class="certificate-card">
             <div class="certificate-icon">🐍</div>
             <span class="certificate-number">04 / COMPLETION</span>
+
             <h3>Python Basic Workshop</h3>
-            <p>Preliminary Step for the Django Internship Program</p>
-            <a href="certificates/certificate 4.pdf"target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-            <span>👁</span>View Certificate<span>↗</span></a>
+
+            <p class="certificate-type">
+                Certificate of Completion
+            </p>
+
+            <div class="certificate-info">
+                <p>
+                    <strong>Program:</strong>
+                    Django Internship Program
+                </p>
+
+                <p>
+                    Preliminary Step for the Internship Program
+                </p>
+            </div>
+
+            <div class="certificate-meta">
+                <span>📅</span>
+                <span>Python Basic Workshop · 2026</span>
+            </div>
+
+            <button class="certificate-link"
+                type="button"
+                data-pdf="certificates/certificate 4.pdf">
+                <span>👁</span>
+                View Certificate
+                <span>↗</span>
+            </button>
         </div>
+
+
         <!-- Certificate 5 -->
         <div class="certificate-card">
             <div class="certificate-icon">📈</div>
             <span class="certificate-number">05 / PARTICIPATION</span>
+
             <h3>Digital Mastery Program</h3>
-            <p>Nextgen Technical Institute</p>
-            <a href="certificates/certificates 5.pdf"target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-link">
-            <span>👁</span>View Certificate<span>↗</span></a>
+
+            <p class="certificate-type">
+                Certificate of Participation
+            </p>
+
+            <div class="certificate-info">
+                <p>
+                    <strong>Organization:</strong>
+                    Nextgen Technical Institute
+                </p>
+            </div>
+
+            <div class="certificate-meta">
+                <span>📅</span>
+                <span>Digital Mastery Program . 2025</span>
+            </div>
+
+            <button class="certificate-link"
+                type="button"
+                data-pdf="certificates/certificates 5.pdf">
+                <span>👁</span>
+                View Certificate
+                <span>↗</span>
+            </button>
         </div>
+
     </div>
 </section>
+
+<!-- ================= POP-OUT CERTIFICATE VIEWER ================= -->
+
+<div class="certificate-overlay" id="certificateOverlay"
+     aria-hidden="true">
+
+    <div class="certificate-modal" id="certificateModal"
+         role="dialog" aria-modal="true"
+         aria-label="Certificate Preview">
+
+        <!-- Modal Header -->
+        <div class="certificate-modal-header">
+
+            <div>
+                <span class="modal-eyebrow">
+                    ✦ CERTIFICATE PREVIEW
+                </span>
+
+                <h2 id="modalCertificateTitle">My Achievement</h2>
+
+                <p>Official Certificate</p>
+            </div>
+
+            <button class="certificate-close"
+                id="certificateClose"
+                type="button"
+                aria-label="Close Certificate">
+                &times;
+            </button>
+
+        </div>
+
+        <!-- PDF Preview -->
+        <div class="certificate-pdf-frame">
+
+            <iframe
+                id="certificatePDF"
+                src=""
+                title="Certificate PDF Preview">
+            </iframe>
+
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="certificate-modal-footer">
+
+            <a href="#" id="certificateDownload"
+               class="certificate-download"
+               download>
+                <i class="fas fa-download"></i>
+                Download PDF
+            </a>
+
+            <button id="certificateFullscreen"
+                class="certificate-fullscreen"
+                type="button">
+                <i class="fas fa-expand"></i>
+                Fullscreen
+            </button>
+
+            <button id="certificateCloseBottom"
+                class="certificate-close-bottom"
+                type="button">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
 <!-- ================= CONTACT ================= -->
 <section id="contact" class="contact">
     <div class="contact-heading">

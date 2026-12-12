@@ -126,3 +126,189 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+/* =========================================
+   CERTIFICATE POP-OUT MODAL INTERACTION
+========================================= */
+
+const certificateOverlay = document.getElementById("certificateOverlay");
+const certificateModal = document.getElementById("certificateModal");
+
+const certificatePDF = document.getElementById("certificatePDF");
+const modalTitle = document.getElementById("modalCertificateTitle");
+
+const closeCertificate = document.getElementById("certificateClose");
+const closeCertificateBottom = document.getElementById("certificateCloseBottom");
+
+const downloadCertificate = document.getElementById("certificateDownload");
+const fullscreenCertificate = document.getElementById("certificateFullscreen");
+
+const certificateButtons = document.querySelectorAll(".certificate-link");
+
+let activeCertificateButton = null;
+
+
+// =========================================
+// OPEN CERTIFICATE
+// =========================================
+
+certificateButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const pdf = button.dataset.pdf;
+        const title = button.dataset.title;
+
+        if (!pdf) {
+            console.error("Certificate PDF path is missing!");
+            return;
+        }
+
+        activeCertificateButton = button;
+
+        // Set certificate information
+        certificatePDF.src = encodeURI(pdf);
+        modalTitle.textContent = title || "Certificate";
+
+        downloadCertificate.href = encodeURI(pdf);
+        downloadCertificate.setAttribute("download", "");
+
+        // Show overlay first
+        certificateOverlay.classList.remove("closing");
+        certificateOverlay.classList.add("active");
+
+        certificateOverlay.setAttribute("aria-hidden", "false");
+
+        document.body.style.overflow = "hidden";
+
+        // Calculate clicked button position
+        requestAnimationFrame(() => {
+
+            const buttonRect = button.getBoundingClientRect();
+            const modalRect = certificateModal.getBoundingClientRect();
+
+            const originX =
+                buttonRect.left + buttonRect.width / 2 - modalRect.left;
+
+            const originY =
+                buttonRect.top + buttonRect.height / 2 - modalRect.top;
+
+            certificateModal.style.setProperty(
+                "--origin-x",
+                `${originX}px`
+            );
+
+            certificateModal.style.setProperty(
+                "--origin-y",
+                `${originY}px`
+            );
+
+        });
+
+    });
+
+});
+
+
+// =========================================
+// CLOSE CERTIFICATE
+// =========================================
+
+function closeCertificateModal() {
+
+    if (!certificateOverlay.classList.contains("active")) return;
+
+    certificateOverlay.classList.add("closing");
+
+    certificateOverlay.classList.remove("active");
+
+    certificateOverlay.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+
+    if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+    }
+
+    // Clear PDF after closing animation
+    setTimeout(() => {
+
+        certificatePDF.src = "";
+
+        certificateOverlay.classList.remove("closing");
+
+    }, 650);
+
+}
+
+
+// =========================================
+// CLOSE BUTTONS
+// =========================================
+
+if (closeCertificate) {
+    closeCertificate.addEventListener("click", closeCertificateModal);
+}
+
+if (closeCertificateBottom) {
+    closeCertificateBottom.addEventListener("click", closeCertificateModal);
+}
+
+
+// =========================================
+// CLICK OUTSIDE MODAL
+// =========================================
+
+if (certificateOverlay) {
+
+    certificateOverlay.addEventListener("click", function(event) {
+
+        if (event.target === certificateOverlay) {
+            closeCertificateModal();
+        }
+
+    });
+
+}
+
+
+// =========================================
+// ESCAPE KEY
+// =========================================
+
+document.addEventListener("keydown", function(event) {
+
+    if (
+        event.key === "Escape" &&
+        certificateOverlay &&
+        certificateOverlay.classList.contains("active")
+    ) {
+        closeCertificateModal();
+    }
+
+});
+
+
+// =========================================
+// FULLSCREEN
+// =========================================
+
+if (fullscreenCertificate) {
+
+    fullscreenCertificate.addEventListener("click", function() {
+
+        if (!document.fullscreenElement) {
+
+            certificateModal.requestFullscreen().catch(error => {
+                console.log("Fullscreen unavailable:", error);
+            });
+
+        } else {
+
+            document.exitFullscreen().catch(() => {});
+
+        }
+
+    });
+
+}

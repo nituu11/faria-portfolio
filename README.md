@@ -1,9 +1,8 @@
 # ✨ Personal Portfolio Website
 
+Welcome to my personal portfolio repository! This project represents my academic journey, technical interests, skills, research interests, achievements, and development projects through a clean, modern, and responsive website.
 
-Welcome to my personal portfolio repository! This project represents my academic journey, technical interests, skills, and development projects through a clean, modern, and responsive website.
-
-The portfolio is designed to provide a professional online presence where visitors can explore my background, technical expertise, projects, and contact information.
+The portfolio is designed to provide a professional online presence where visitors can explore my background, technical expertise, research interests, projects, certificates, and contact information.
 
 ---
 
@@ -17,9 +16,9 @@ The portfolio is designed to provide a professional online presence where visito
 
 Hello! I'm **Faria Islam**, a Computer Science and Engineering student at **Bangladesh Army International University of Science & Technology**.
 
-I am passionate about technology, programming, and web development. I enjoy exploring new technologies, improving my technical knowledge, and building practical projects.
+I am passionate about technology, programming, research, and web development. I enjoy exploring new technologies, improving my technical knowledge, and building practical projects.
 
-I created this portfolio to showcase my learning journey, academic background, technical skills, and projects in one place.
+I created this portfolio to showcase my learning journey, academic background, technical skills, research interests, and projects in one place.
 
 ---
 
@@ -31,7 +30,9 @@ I created this portfolio to showcase my learning journey, academic background, t
 - **About Section** – Background, interests, and career goals.
 - **Education Section** – Academic qualifications and educational journey.
 - **Skills & Tech Stack** – Organized presentation of technical skills.
-- **Projects Showcase** – Highlights of academic and personal projects.
+- **Research and Publications** – Showcases research interests and related work.
+- **Projects Showcase** – Highlights academic and personal projects.
+- **Certificates Section** – Displays workshop participation and completion certificates.
 - **Resume Download** – Easy access to my resume.
 - **Contact Section** – Contact information and message form.
 - **Dark & Light Mode** – Switch between two visual themes.
@@ -60,13 +61,19 @@ Personal-Portfolio/
 │   ├── certificate 1.pdf
 │   ├── certificate 2.pdf
 │   ├── certificate 3.pdf
-│   └── certificate 4.pdf
+│   ├── certificate 4.pdf
+│   └── certificates 5.pdf
 │
 ├── css/
 │   └── style.css
 │
 ├── images/
-│   └── profile.jpg
+│   ├── care-platform.png
+│   ├── diabetic-foot.png
+│   ├── health-monitoring.png
+│   ├── job-portal.jpg
+│   ├── profile.jpg
+│   └── research-foot.png
 │
 ├── js/
 │   └── script.js
@@ -88,7 +95,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/nituu11/faria-portfolio
+git clone https://github.com/nituu11/faria-portfolio.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -113,7 +120,9 @@ The website includes the following main sections:
 - About Me
 - Education
 - Skills & Tech Stack
+- Research
 - Projects
+- Certificates
 - Contact
 
 ---
@@ -125,6 +134,7 @@ The website includes the following main sections:
 - Understand responsive web design principles.
 - Implement interactive website features.
 - Present academic achievements and technical skills.
+- Showcase research interests and related work.
 - Establish an online professional presence.
 
 ---
@@ -138,15 +148,15 @@ I plan to improve this portfolio by adding:
 - Improved contact form functionality.
 - New technologies and technical skills.
 - Further UI/UX enhancements.
+- More research-related content and updates.
 
 ---
 
 ## 📬 Connect With Me
 
-
 - **GitHub:** [My GitHub Profile](https://github.com/nituu11)
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/faria-islam111/)
-- **Email:** fariaislamnitu11@gmail.com
+- **Email:** [fariaislamnitu11@gmail.com](mailto\:fariaislamnitu11@gmail.com)
 
 ---
 
